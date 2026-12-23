@@ -1,0 +1,6 @@
+Invoice Number: INV-1004
+Customer Name: Priya Sharma
+Invoice Date: 2026-12-18
+Tax Amount: 270.00
+Total Amount: 1500.00
+Currency: INR

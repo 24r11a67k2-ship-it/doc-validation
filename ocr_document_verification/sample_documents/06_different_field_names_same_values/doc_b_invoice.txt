@@ -1,0 +1,5 @@
+Inv No: inv-1006
+Customer Name: john smith
+Invoice Date: 2026-12-22
+Total Amount: 1500.00
+Currency: INR

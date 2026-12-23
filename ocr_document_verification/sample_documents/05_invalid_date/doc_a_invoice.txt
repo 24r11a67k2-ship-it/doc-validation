@@ -1,0 +1,5 @@
+Invoice Number: INV-1005
+Customer Name: Elena Rostova
+Invoice Date: 2026-12-22
+Total Amount: 2500.00
+Currency: USD

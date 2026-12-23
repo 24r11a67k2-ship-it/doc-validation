@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+myenv/
+.venv/
+venv/
+*.egg-info/
+
+# Local DB & private uploads
+docuvalidate/backend/db.sqlite3
+docuvalidate/backend/db.sqlite3-journal
+docuvalidate/backend/private_storage/
+docuvalidate/backend/.env
+.env
+
+# Node
+node_modules/
+docuvalidate/frontend/node_modules/
+docuvalidate/frontend/dist/
+docuvalidate/frontend/.env
+docuvalidate/frontend/.env.local
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

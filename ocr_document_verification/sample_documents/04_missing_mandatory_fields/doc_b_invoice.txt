@@ -1,0 +1,4 @@
+Customer Name: Priya Sharma
+Invoice Date: 2026-12-18
+Total Amount: 1500.00
+Currency: INR

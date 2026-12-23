@@ -1,0 +1,4 @@
+Invoice No:  INV-1006  
+Client Name:  JOHN SMITH  
+Bill Date: 22/12/2026
+Grand Total: ₹1,500.00

@@ -1,0 +1,16 @@
+Personal Reference Details
+
+Name: Rahul Sharma
+Age: 28
+Email: rahul.sharma@example.com
+
+Reference Type: Personal Reference
+
+Details:
+
+Full Name: Rahul Sharma
+Age: 28 years
+Email Address: rahul.sharma@example.com
+Relationship: Professional Colleague
+
+Note: All details are fictional and for sample purposes only.

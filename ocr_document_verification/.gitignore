@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Django / Local data
+ocr_document_verification/backend/db.sqlite3
+ocr_document_verification/backend/db.sqlite3-journal
+ocr_document_verification/backend/private_uploads/
+ocr_document_verification/backend/.env
+.env
+*.log
+
+# Node / Frontend
+node_modules/
+ocr_document_verification/frontend/node_modules/
+ocr_document_verification/frontend/dist/
+ocr_document_verification/frontend/.env
+ocr_document_verification/frontend/.env.local
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

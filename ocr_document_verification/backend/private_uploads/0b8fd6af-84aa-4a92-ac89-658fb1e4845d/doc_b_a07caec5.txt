@@ -1,0 +1,5 @@
+Inv No: INV-900
+Client Name: Alice
+Invoice Date: 2026-12-22
+Total Amount: 1800.00
+Currency: INR
